@@ -1,0 +1,10 @@
+# OS
+.DS_Store
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtualenv at repo root
+.venv/

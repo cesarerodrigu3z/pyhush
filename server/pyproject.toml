@@ -1,0 +1,9 @@
+[project]
+name = "pyhush-server"
+version = "0.1.0"
+description = "PyHush - A top notch secrets management service"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.119.0",
+]

@@ -1,0 +1,2 @@
+# Architecture
+@ARCHITECTURE.md
